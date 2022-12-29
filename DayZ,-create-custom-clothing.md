@@ -192,3 +192,22 @@ You can open any pbo-file using the [PBO Manager v1.4 beta](https://native-netwo
 ![image](https://user-images.githubusercontent.com/1233021/209934799-49070ee1-5d42-4e40-8368-36690df1fd98.png)
 
 (This is the content of our current 'Starting Clothing Set' for our servers as an example)
+
+#Sign the pbo file
+1. Start the **DS Utilities**
+
+![image](https://user-images.githubusercontent.com/1233021/209935840-72b63af2-4fbb-4b35-a370-6a1db1c017d7.png)
+
+![image](https://user-images.githubusercontent.com/1233021/209935855-ca727f12-6a07-4f96-8432-f07e50b62370.png)
+
+2. Add the source directory
+
+![image](https://user-images.githubusercontent.com/1233021/209935889-fa7a13dc-bb57-4ca5-891e-293451d18197.png)
+
+3. Press 
+![image](https://user-images.githubusercontent.com/1233021/209935899-183e2ced-c839-47a1-b81a-c71ee6a7c6d5.png)
+
+![image](https://user-images.githubusercontent.com/1233021/209935913-1dab3364-96a5-433e-b10b-2abc825dde86.png)
+
+![image](https://user-images.githubusercontent.com/1233021/209935927-e560f29f-6324-4ed5-855f-1ef0f267cd85.png)
+
