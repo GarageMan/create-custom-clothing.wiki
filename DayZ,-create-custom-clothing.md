@@ -21,6 +21,8 @@
 
 5.1. Start Texture Viewer
 
+![image](https://user-images.githubusercontent.com/1233021/209937481-1afb6c40-8b99-4f60-9b7c-b9aea8274a7d.png)
+
 5.2. Open the required paa-files in volume P:/DZ/characters/headgear/data (e.g.) 
 
 ![image](https://user-images.githubusercontent.com/1233021/209932658-94e5e9e7-eefb-4071-ab19-3035daea49ad.png)
@@ -238,10 +240,11 @@ DC_Starter_Winter_Sneakers
 DC_ImpCourierBag
 ```
 
-#Publishing the workshop
+# Publishing the workshop
+
 1. Run the Publisher
 
-![image](https://user-images.githubusercontent.com/1233021/209936714-dbca365d-f651-4451-91e4-05c41fafbe30.png)
+![image](https://user-images.githubusercontent.com/1233021/209937374-e8511bc3-060a-411f-b777-d6dbc78fea5e.png)
 
 ![image](https://user-images.githubusercontent.com/1233021/209936724-1dee7af8-bb1d-4e84-9123-841b3843a034.png)
 
