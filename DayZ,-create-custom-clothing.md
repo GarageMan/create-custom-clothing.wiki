@@ -134,24 +134,9 @@ Clearing temp folder. [temp=]=C:\Users\lutz-\AppData\Local\Temp\dc_starter_cloth
 Done.
 
 Syncing folders... [source]=D:\My DayZ working directory (Nitrado)\Workshops\DC_starter_clothing, [sync]=C:\Users\lutz-\AppData\Local\Temp\dc_starter_clothing
-Syncing file "data\backpacks\DC_bp_improvised_co.paa"
-File sync done
 Syncing file "data\headgear\DC_beaniehat_black_co.paa"
 File sync done
-Syncing file "data\headgear\DC_beaniehat_grey_co.paa"
-File sync done
-Syncing file "data\pants\DC_jeans_black_co.paa"
-File sync done
-Syncing file "data\pants\DC_jeans_grey_co.paa"
-File sync done
-Syncing file "data\shoes\DC_sneakers_black_co.paa"
-File sync done
-Syncing file "data\shoes\DC_sneakers_white_co.paa"
-File sync done
-Syncing file "data\tops\DC_hoodie_grey_co.paa"
-File sync done
-Syncing file "data\tops\DC_tshirt_black_co.paa"
-File sync done
+
 Done.
 
 Converting configs ...
@@ -210,4 +195,68 @@ You can open any pbo-file using the [PBO Manager v1.4 beta](https://native-netwo
 ![image](https://user-images.githubusercontent.com/1233021/209935913-1dab3364-96a5-433e-b10b-2abc825dde86.png)
 
 ![image](https://user-images.githubusercontent.com/1233021/209935927-e560f29f-6324-4ed5-855f-1ef0f267cd85.png)
+
+#Create additional files
+1. Create a new folder Files in the @-directory.
+
+![image](https://user-images.githubusercontent.com/1233021/209936025-3fb80609-cad5-40c3-8784-83a6c8ad929e.png)
+
+2. Add files on your demand, e.g., the **types.xml**
+
+![image](https://user-images.githubusercontent.com/1233021/209936069-63aa7979-d5ce-453d-951a-b8aacab5c2b2.png)
+
+**Types.xml** with the lifetime for each object (starting gear should disappear soon after dropping it, like 5 seconds)
+
+```XML
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<types>
+	<type name="DC_beaniehat_black">
+		<nominal>0</nominal>
+		<lifetime>5</lifetime>
+		<restock>0</restock>
+		<min>?</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="=" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="clothes"/>
+	</type>
+</types>
+```
+
+I recommend adding an additional file listing the classnames, like **classnames.txt**
+```DC_Starter_Jeans
+DC_Starter_BeanieHat
+DC_Starter_TShirt
+DC_Starter_Sneakers
+
+DC_Starter_Winter_Jeans
+DC_Starter_Winter_Hoodie
+DC_Starter_Winter_BeanieHat
+DC_Starter_Winter_Sneakers
+
+DC_ImpCourierBag
+```
+
+#Publishing the workshop
+1. Run the Publisher
+
+![image](https://user-images.githubusercontent.com/1233021/209936714-dbca365d-f651-4451-91e4-05c41fafbe30.png)
+
+![image](https://user-images.githubusercontent.com/1233021/209936724-1dee7af8-bb1d-4e84-9123-841b3843a034.png)
+
+2. Give the workshop a name or select a workshop to be updated (like in that example).
+3. Select the Files (that is the @folder!)
+
+![image](https://user-images.githubusercontent.com/1233021/209936756-e3e8194c-e065-499b-b577-2bd816912caf.png)
+
+![image](https://user-images.githubusercontent.com/1233021/209936769-649a017c-fee7-4683-8f30-b9b76039566b.png)
+
+![image](https://user-images.githubusercontent.com/1233021/209936777-3a19316e-58d5-407a-b8b0-23ea9f9ef95c.png)
+
+Press ![image](https://user-images.githubusercontent.com/1233021/209936800-8f0ecaa6-3f8a-418c-be69-ac647811b852.png)
+
+![image](https://user-images.githubusercontent.com/1233021/209936821-d53ab11e-2770-4bcc-9452-8b2bf9846bea.png)
+
+![image](https://user-images.githubusercontent.com/1233021/209936832-43337261-d414-4a32-a32c-c98c421e23d5.png)
 
