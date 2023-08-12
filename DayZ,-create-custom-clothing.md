@@ -52,7 +52,7 @@
 
 ![image](https://user-images.githubusercontent.com/1233021/209933042-83852579-ef8b-4c9a-8b06-adaf460a2343.png)
 
-```XML
+```cpp
 class CfgPatches
 {
 	class DC_starter_clothing		// This has to be the same as the name of the workshop folder!!!
