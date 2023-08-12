@@ -294,7 +294,7 @@ The value of that variable has to be the same as the class name of the flag (and
 		scope = 2;
 		hiddenSelectionsTextures[] = 
 		{
-			"\DovecoteModPack\gear\camping\DC_flag.paa"
+			"DovecoteModPack\gear\camping\DC_flag.paa"
 		};
 	};
 ```
@@ -315,15 +315,15 @@ To craft armbands from the custom flag, the following has to be added:
 		color = "Dovecote";						// the name of the Armband_ has to be the same as the value of color!
 		hiddenSelectionsTextures[]=
 		{
-			"\DoveCoteModPack\gear\camping\DC_flag.paa",		// 9x the same entry, why ever ;-)
-			"\DoveCoteModPack\gear\camping\DC_flag.paa",
-			"\DoveCoteModPack\gear\camping\DC_flag.paa",
-			"\DoveCoteModPack\gear\camping\DC_flag.paa",
-			"\DoveCoteModPack\gear\camping\DC_flag.paa",
-			"\DoveCoteModPack\gear\camping\DC_flag.paa",
-			"\DoveCoteModPack\gear\camping\DC_flag.paa",
-			"\DoveCoteModPack\gear\camping\DC_flag.paa",
-			"\DoveCoteModPack\gear\camping\DC_flag.paa"
+			"DoveCoteModPack\gear\camping\DC_flag.paa",		// 9x the same entry, why ever ;-)
+			"DoveCoteModPack\gear\camping\DC_flag.paa",
+			"DoveCoteModPack\gear\camping\DC_flag.paa",
+			"DoveCoteModPack\gear\camping\DC_flag.paa",
+			"DoveCoteModPack\gear\camping\DC_flag.paa",
+			"DoveCoteModPack\gear\camping\DC_flag.paa",
+			"DoveCoteModPack\gear\camping\DC_flag.paa",
+			"DoveCoteModPack\gear\camping\DC_flag.paa",
+			"DoveCoteModPack\gear\camping\DC_flag.paa"
 		};
 	};
 ```
