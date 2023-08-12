@@ -31,9 +31,15 @@
 
 6. **Modify** the structure of the png files (e.g., using Paint.net), and save as a new file with a new name (e.g. adding a prefix like DC for 'Dovecote': DC_*.png). 
 
-**Watch out the size of the png files**: The size must be based on 2, so 1024x1024, 512x512, etc. If the size is wrong, the image will appear in yellow/green in DayZ!
+|You can directly open PAA files in Paint.net using that plugin: [PAATYPE.dll](https://p3dm.ru/soft/resource-extractors/10685-paa-pac-plugin-for-paintnet-v4020-net-47.html).|
+| --- |
+|I tested the RAR file with Bitdefender, and it is secure! The plugin works fine!|
+
+**Watch out the size of the png files**: The size must be based on 2, so 1024 x 1024, 512 x 256, 64 x 256, etc. If the size is wrong, the image will appear in yellow/green in DayZ!
 
 ![image](https://user-images.githubusercontent.com/1233021/209932884-f0594778-4f32-4097-83ef-84a67e187a77.png)
+
+**For flags: Use the size of 512 x 256 (width x heigth)**
 
 7. **Convert** the png-files into paa-files using the Texture Viewer (Do not just rename the file type!!):
 7.1. Start Texture Viewer
@@ -262,4 +268,72 @@ Press ![image](https://user-images.githubusercontent.com/1233021/209936800-8f0ec
 ![image](https://user-images.githubusercontent.com/1233021/209936821-d53ab11e-2770-4bcc-9452-8b2bf9846bea.png)
 
 ![image](https://user-images.githubusercontent.com/1233021/209936832-43337261-d414-4a32-a32c-c98c421e23d5.png)
+
+# Create your own custom flag (and armbands)
+
+The value of that variable has to be the same as the class name of the flag (and the armband), like: 
+
+	Armband_YOURNAME
+	Flag_YOURNAME
+	color="YOURNAME"
+
+**The size of the PAA-file for the flag has to be 512 x 256 (width x heigth)!**
+
+![image](https://github.com/GarageMan/create-custom-clothing/assets/1233021/4ee121fc-0540-4505-a28c-5635f5a464f0)
+
+
+## The flag code
+
+```cpp
+	class Flag_Base;
+	class Flag_Dovecote: Flag_Base							// the name of the Flag_ has to be the same as the value of color!
+	{
+		displayName = "Dovecote flag";
+		descriptionShort = "A Dovecote branded flag that can be attached to a flag pole.";
+		color = "Dovecote";									// the name of the Flag_ has to be the same as the value of color!
+		scope = 2;
+		hiddenSelectionsTextures[] = 
+		{
+			"\DovecoteModPack\gear\camping\DC_flag.paa"
+		};
+	};
+```
+
+![image](https://github.com/GarageMan/create-custom-clothing/assets/1233021/f92ed5e6-1cf1-462f-a3cd-e5c880d082c7)
+
+
+## The armbands
+
+To craft armbands from the custom flag, the following has to be added:
+
+```cpp
+	class Armband_ColorBase;
+	class Armband_Dovecote: Armband_ColorBase				// the name of the Armband_ has to be the same as the Flag_!
+	{
+		scope = 2;
+		visibilityModifier = 0.94999999;
+		color = "Dovecote";						// the name of the Armband_ has to be the same as the value of color!
+		hiddenSelectionsTextures[]=
+		{
+			"\DoveCoteModPack\gear\camping\DC_flag.paa",		// 9x the same entry, why ever ;-)
+			"\DoveCoteModPack\gear\camping\DC_flag.paa",
+			"\DoveCoteModPack\gear\camping\DC_flag.paa",
+			"\DoveCoteModPack\gear\camping\DC_flag.paa",
+			"\DoveCoteModPack\gear\camping\DC_flag.paa",
+			"\DoveCoteModPack\gear\camping\DC_flag.paa",
+			"\DoveCoteModPack\gear\camping\DC_flag.paa",
+			"\DoveCoteModPack\gear\camping\DC_flag.paa",
+			"\DoveCoteModPack\gear\camping\DC_flag.paa"
+		};
+	};
+```
+
+![image](https://github.com/GarageMan/create-custom-clothing/assets/1233021/f3d6316b-34fb-4311-bec6-74d4e86876d7)
+
+![image](https://github.com/GarageMan/create-custom-clothing/assets/1233021/39b8609c-8eeb-484c-8714-d0203529f9f1)
+
+
+
+
+
 
