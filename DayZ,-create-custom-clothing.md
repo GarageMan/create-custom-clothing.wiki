@@ -1,5 +1,5 @@
 # Create the source data
-1. Mount the drive P: and extract the server data via the DayZ Tools:
+1. Mount the drive P: and extract the game data via the DayZ Tools:
 
 ![image](https://user-images.githubusercontent.com/1233021/209932153-08d04349-ae96-4a37-a885-591066fdbe84.png)
 
