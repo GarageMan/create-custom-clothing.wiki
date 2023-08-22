@@ -35,7 +35,9 @@
 | --- |
 |I tested the RAR file with Bitdefender, and it is secure! The plugin works fine!|
 
-**Watch out the size of the png files**: The size must be based on 2, so 1024 x 1024, 512 x 256, 64 x 256, etc. If the size is wrong, the image will appear in yellow/green in DayZ!
+**Watch out the size of the png files**: The size must be based on 2, so 1024 x 1024, 512 x 256, 64 x 256, etc. If the size is wrong, the image will appear in yellow/greenish.
+
+White colored objects mean: The path to the rvmat (?) is incorrect.
 
 ![image](https://user-images.githubusercontent.com/1233021/209932884-f0594778-4f32-4097-83ef-84a67e187a77.png)
 
